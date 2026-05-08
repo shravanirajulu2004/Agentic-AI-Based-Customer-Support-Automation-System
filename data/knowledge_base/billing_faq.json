@@ -1,0 +1,37 @@
+[
+  {
+    "question": "How do I get a refund?",
+    "answer": "To request a refund, log into your account, go to Orders, select the order, and click 'Request Refund'. Refunds are processed within 5–7 business days to your original payment method. For orders older than 30 days, please contact support directly.",
+    "category": "billing"
+  },
+  {
+    "question": "Why was I charged twice?",
+    "answer": "Double charges are usually caused by a network error during checkout. The duplicate charge is automatically reversed within 3–5 business days. If it has not reversed after 7 days, please provide your order number and we will manually process the reversal.",
+    "category": "billing"
+  },
+  {
+    "question": "How do I update my payment method?",
+    "answer": "Go to Account Settings → Payment Methods → Add New Card or select an existing card and click Edit. Changes take effect immediately for future charges.",
+    "category": "billing"
+  },
+  {
+    "question": "When will my subscription renew?",
+    "answer": "Your subscription renews on the anniversary of your sign-up date. You can view the exact renewal date in Account Settings → Subscription. You will receive an email reminder 7 days before renewal.",
+    "category": "billing"
+  },
+  {
+    "question": "How do I cancel my subscription?",
+    "answer": "To cancel, go to Account Settings → Subscription → Cancel Plan. You will retain access until the end of your current billing period. We do not offer prorated refunds on cancellations unless there is a service outage.",
+    "category": "billing"
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, Mastercard, American Express, PayPal, and bank transfers (ACH). Cryptocurrency is not currently supported.",
+    "category": "billing"
+  },
+  {
+    "question": "I have an unexpected charge on my card.",
+    "answer": "Unexpected charges could be from a trial period ending, a plan upgrade, or a usage-based fee. Log in and check your Billing History for a full breakdown. If the charge is unrecognised, contact us with the transaction ID and date.",
+    "category": "billing"
+  }
+]

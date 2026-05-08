@@ -1,0 +1,37 @@
+[
+  {
+    "question": "The app keeps crashing.",
+    "answer": "First, clear the app cache (Settings → App → Clear Cache) and restart. If the problem persists, uninstall and reinstall the latest version. Make sure your device OS is updated. If crashes continue, send us your device model, OS version, and the time of the crash so we can check server logs.",
+    "category": "technical"
+  },
+  {
+    "question": "I cannot log in to my account.",
+    "answer": "Try resetting your password via 'Forgot Password' on the login screen. Check that Caps Lock is off and you are using the correct email. If two-factor authentication is enabled, check your authenticator app. If locked out after multiple attempts, wait 15 minutes before trying again.",
+    "category": "technical"
+  },
+  {
+    "question": "How do I reset my password?",
+    "answer": "Click 'Forgot Password' on the login page and enter your registered email. You will receive a reset link within 2 minutes. Check your spam folder if it does not arrive. The link expires after 30 minutes.",
+    "category": "technical"
+  },
+  {
+    "question": "My data is not syncing across devices.",
+    "answer": "Ensure you are signed into the same account on all devices. Force a manual sync by going to Settings → Sync → Sync Now. Check that you have an active internet connection. If the issue persists after 10 minutes, sign out and back in on the affected device.",
+    "category": "technical"
+  },
+  {
+    "question": "I am getting an 'Error 500' message.",
+    "answer": "Error 500 is a server-side error. Our team is automatically alerted. Please check our Status Page (status.example.com) for any ongoing incidents. If no incident is listed, please report the error with the URL you were visiting and the time it occurred.",
+    "category": "technical"
+  },
+  {
+    "question": "How do I export my data?",
+    "answer": "Go to Account Settings → Privacy → Export Data. You will receive a download link via email within 24 hours containing all your data in JSON format.",
+    "category": "technical"
+  },
+  {
+    "question": "The upload feature is not working.",
+    "answer": "Check that your file is under the 50 MB limit and is a supported format (PDF, JPG, PNG, DOCX, CSV). Disable browser extensions temporarily as they can interfere. Try a different browser or the mobile app. If the issue continues, share the file size and format.",
+    "category": "technical"
+  }
+]

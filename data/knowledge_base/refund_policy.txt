@@ -1,0 +1,35 @@
+REFUND POLICY
+
+Effective Date: January 1, 2025
+
+1. STANDARD REFUND WINDOW
+We offer a 30-day money-back guarantee on all paid plans. If you are not satisfied with our service within the first 30 days of your initial purchase, contact us and we will issue a full refund, no questions asked.
+
+2. SUBSCRIPTION REFUNDS
+Monthly subscriptions: Refunds are available within 7 days of each billing cycle start.
+Annual subscriptions: Refunds are available within 30 days of purchase or renewal. After 30 days, the subscription fee is non-refundable; however, you will retain access until the end of the billing period.
+
+3. ONE-TIME PURCHASES
+Add-ons and one-time purchases are refundable within 14 days of purchase if unused. Once an add-on has been activated or consumed, it is non-refundable.
+
+4. EXCEPTIONS
+The following are non-refundable under any circumstances:
+- API usage charges beyond the included quota
+- Custom integrations or professional services
+- Accounts suspended or terminated due to violation of our Terms of Service
+
+5. HOW TO REQUEST A REFUND
+Submit a refund request through:
+- Your account portal: Account Settings → Billing → Request Refund
+- Email: billing@example.com with subject line "Refund Request – [Your Order ID]"
+- Live chat during business hours
+
+Refunds are processed within 5–7 business days. The exact date funds appear in your account depends on your bank or card issuer.
+
+6. CHARGEBACKS
+We request that you contact us before initiating a chargeback with your bank. We resolve billing disputes quickly and chargebacks can delay resolution. If a chargeback is filed, your account may be suspended pending investigation.
+
+7. CHANGES TO THIS POLICY
+We reserve the right to update this policy. Changes will be communicated via email and posted on our website at least 30 days before taking effect.
+
+Contact us at billing@example.com with any questions about this policy.

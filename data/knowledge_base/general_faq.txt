@@ -1,0 +1,31 @@
+GENERAL FREQUENTLY ASKED QUESTIONS
+
+What are your support hours?
+Our support team is available Monday to Friday, 9 AM to 6 PM Eastern Time. For urgent issues outside of these hours, our automated system can handle common requests 24/7. Critical outages are monitored around the clock.
+
+How long does it take to get a response?
+Most tickets receive a first response within 2 hours during business hours. Complex technical issues may take up to 24 hours. Escalated or high-priority tickets are handled within 1 hour.
+
+How do I submit a support ticket?
+You can submit a ticket through our Help Center at help.example.com, by emailing support@example.com, or by using the Live Chat feature in the bottom-right corner of any page.
+
+Can I speak to a human agent?
+Yes. If our automated system cannot resolve your issue, you can request a human agent at any time by typing "speak to agent" in the chat or by clicking "Escalate to Human" in your ticket view.
+
+How do I track my ticket status?
+Log in to your account and go to Help Center → My Tickets. You will see the status (Open, In Progress, Resolved) and the full conversation history.
+
+What is your privacy policy?
+We take privacy seriously. We never sell your data to third parties. Your data is encrypted at rest and in transit. You can request a full data export or deletion at any time via Account Settings → Privacy.
+
+How do I give feedback about the product?
+You can submit product feedback via our Feedback Portal at feedback.example.com or by clicking "Give Feedback" in the app menu. We review all submissions weekly and update our public roadmap monthly.
+
+Can I change my account email address?
+Yes. Go to Account Settings → Profile → Email Address. You will need to verify the new email before the change takes effect. For security, a confirmation email is also sent to your old address.
+
+Do you offer a free trial?
+Yes, we offer a 14-day free trial with full access to all features. No credit card is required to start. At the end of the trial, you can choose a plan or your account will be downgraded to the free tier.
+
+How do I delete my account?
+Go to Account Settings → Privacy → Delete Account. Your data will be permanently deleted within 30 days. This action is irreversible.
